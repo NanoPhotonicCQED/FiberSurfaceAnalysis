@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environment
+.venv/
+venv/
+
+# Test / tool caches
+.pytest_cache/
+
+# Markdown files
+*.md
+
+# Output the app writes next to the data
+*csv/
+line_profiles/
+roc_profiles/
+reports/
+line_results.csv
+roc_results.csv
+
+# Editor / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini

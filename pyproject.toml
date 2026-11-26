@@ -1,0 +1,22 @@
+[project]
+name = "fiberdata"
+version = "0.1.0"
+description = "Height-map conversion, line profiles and reports for Zygo / Keyence fiber measurements"
+requires-python = ">=3.10"
+dependencies = ["numpy", "matplotlib", "PySide6"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.gui-scripts]
+fiberdata = "fiberdata.gui.launcher:main"
+
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["fiberdata*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
